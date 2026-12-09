@@ -1,65 +1,81 @@
 <h1 align="center">Hello, I'm Paul Cedrick 👋</h1>
+<p align="center">
+  <strong>Senior Product Engineer</strong> · Full-Stack Web, AI-Native Workflows & Open-Source Developer Tooling
+</p>
 
-<h2>About Me</h2>
-<p>I'm a product engineer from the Philippines with a strong foundation in software engineering. I absolutely love diving into new technologies, including AI, and pushing the boundaries of what's possible. My true passion lies in crafting scalable web applications using cutting-edge serverless technologies and building innovative products. As a full-stack developer with a knack for backend development, I focus on creating products that solve real-world problems and deliver exceptional user experiences. I'm always eager to learn something new every day and bring innovative solutions to life!</p>
+## About Me
 
-<div>
-  <h2>Socials</h2>
-  <p>You can reach out to me through the following channels</p>
+I'm a **Senior Product Engineer** (10+ years as a Senior Software Engineer) based in the Philippines, currently at **Domain** building and modernizing core SaaS products for Australian real estate agents.
+
+I care deeply about the whole product—from design partnership and architecture reviews to shipping reliable full-stack systems—and I use **AI coding agents and custom developer tooling** as a force multiplier for team velocity and product quality.
+
+## Open Source
+
+- **[`openartifactd`](https://github.com/paulcedrick/openartifactd)** · [Docs](https://paulcedrick.github.io/openartifactd/)  
+  Self-hosted artifact server enabling AI coding agents (**Claude Code, Codex, Cursor**) and scripts to publish versioned HTML prototypes, plans, and reports over **MCP or HTTP**. Runs as a single Bun process with subdomain-isolated sandboxed iframe rendering, HMAC-signed view tokens, GitHub/OIDC auth, PostgreSQL, and local or S3 storage.  
+  `TypeScript` · `Bun` · `Hono` · `TanStack Start` · `PostgreSQL` · `MCP`
+
+- **[`oxlint-plugin-boundaries`](https://github.com/paulcedrick/oxlint-plugin-boundaries)** · [npm](https://www.npmjs.com/package/oxlint-plugin-boundaries)  
+  Resolver-less, config-driven architectural boundary enforcement plugin for **Oxlint** (with **ESLint v9** compatibility) across Bun, pnpm, npm, and Yarn monorepos. Uses `createOnce` fast-skipping to avoid unnecessary AST traversal and supports typed allow/disallow dependency matrices, `import type` carve-outs, and path aliases.  
+  `TypeScript` · `Oxlint` · `ESLint v9` · `Static Analysis`
+
+## AI Tooling & Engineering Workflows
+
+A big part of my day-to-day focus is turning AI coding agents into reliable, repeatable leverage for product teams:
+
+- **Reusable Agent Skills:** Authoring standardized custom skills for **Claude Code** and coding agents to codify team conventions and repeatable engineering workflows.
+- **Workflow Automation:** Automating recurring engineering loops—**issue triaging, QA validation, and pull request reviews**—so teams spend more time on product decisions and architecture.
+- **Narrated Agent Review Tooling:** Built an internal developer tool that turns coding-agent runs into **video walkthroughs with voice-over**, giving teammates fast, transparent visibility into agent-authored changes.
+- **Figma Prototype Sharing Tooling:** Built an internal tool enabling product designers to publish and share interactive prototypes directly from **Figma**, tightening design-to-engineering feedback loops.
+- **MCP & Agent Infrastructure:** Building self-hosted MCP servers and sandboxed review tools ([`openartifactd`](https://github.com/paulcedrick/openartifactd)) that bridge autonomous agents and human product review.
+
+## Core Stack
+
+### Primary Stack
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-black?logo=typescript" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-black?logo=react" alt="React">
+  <img src="https://img.shields.io/badge/TanStack%20Start-black" alt="TanStack Start">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-black?logo=tailwindcss" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Node.js-black?logo=node.js" alt="Node.js">
+  <img src="https://img.shields.io/badge/Bun-black?logo=bun" alt="Bun">
+  <img src="https://img.shields.io/badge/Hono-black?logo=hono" alt="Hono">
+  <img src="https://img.shields.io/badge/PostgreSQL-black?logo=postgresql" alt="PostgreSQL">
+</p>
+
+### AI & Developer Tooling
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-black?logo=anthropic" alt="Claude Code">
+  <img src="https://img.shields.io/badge/MCP-black" alt="MCP">
+  <img src="https://img.shields.io/badge/Oxlint-black" alt="Oxlint">
+  <img src="https://img.shields.io/badge/ESLint-black?logo=eslint" alt="ESLint">
+  <img src="https://img.shields.io/badge/Figma-black?logo=figma" alt="Figma">
+</p>
+
+### Cloud, Data & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/AWS-black" alt="AWS">
+  <img src="https://img.shields.io/badge/GraphQL-black?logo=graphql" alt="GraphQL">
+  <img src="https://img.shields.io/badge/Redis-black?logo=redis" alt="Redis">
+  <img src="https://img.shields.io/badge/MySQL-black?logo=mysql" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-black?logo=docker" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-black?logo=git" alt="Git">
+</p>
+
+## Connect
+
+<p>
+  <a href="https://paulcedrick.com">
+    <img src="https://img.shields.io/badge/paulcedrick.com-black" alt="Website">
+  </a>
   <a href="https://www.linkedin.com/in/paul-cedrick-artigo-227644a1/">
-    <img src="https://img.shields.io/badge/LinkedIn-black?logo=linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-black?logo=linkedin" alt="LinkedIn">
   </a>
   <a href="https://x.com/porukobayashi">
-    <img src="https://img.shields.io/badge/X-black?logo=x">
+    <img src="https://img.shields.io/badge/X-black?logo=x" alt="X">
   </a>
   <a href="https://www.threads.net/@iam.kyuuu">
-    <img src="https://img.shields.io/badge/Threads-black?logo=threads">
+    <img src="https://img.shields.io/badge/Threads-black?logo=threads" alt="Threads">
   </a>
-</div>
-
-<h2>Software Stack</h2>
-<p>The following stack includes technologies that I use regularly or have substantial experience with</p>
-
-<h3>Languages</h3>
-<p>
-  <img src="https://img.shields.io/badge/Typescript-black?logo=typescript">
-  <img src="https://img.shields.io/badge/Golang-black?logo=go">
-  <img src="https://img.shields.io/badge/.NET-black?logo=dotnet">
-  <img src="https://img.shields.io/badge/Python-black?logo=python">
-  <img src="https://img.shields.io/badge/PHP-black?logo=php">
-</p>
-
-<h3>Frontend Frameworks & Tools</h3>
-<p>
-  <img src="https://img.shields.io/badge/React-black?logo=react">
-  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js">
-  <img src="https://img.shields.io/badge/Remix-black?logo=remix">
-  <img src="https://img.shields.io/badge/Vue.js-black?logo=vue.js">
-  <img src="https://img.shields.io/badge/Svelte-black?logo=svelte">
-  <img src="https://img.shields.io/badge/TailwindCSS-black?logo=tailwindcss">
-  <img src="https://img.shields.io/badge/Hydrogen-black?logo=shopify">
-</p>
-
-<h3>Backend</h3>
-<p>
-  <img src="https://img.shields.io/badge/Node.js-black?logo=node.js">
-  <img src="https://img.shields.io/badge/SST-black?logo=sst">
-  <img src="https://img.shields.io/badge/Hono-black?logo=hono">
-  <img src="https://img.shields.io/badge/Flask-black?logo=flask">
-  <img src="https://img.shields.io/badge/WordPress-black?logo=wordpress">
-  <img src="https://img.shields.io/badge/Shopify-black?logo=shopify">
-</p>
-
-<h3>Databases</h3>
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-black?logo=postgresql">
-  <img src="https://img.shields.io/badge/DynamoDB-black?logo=amazondynamodb">
-  <img src="https://img.shields.io/badge/MySQL-black?logo=mysql">
-  <img src="https://img.shields.io/badge/PlanetScale-black?logo=planetscale">
-</p>
-
-<h3>Other Tools</h3>
-<p>
-  <img src="https://img.shields.io/badge/Git-black?logo=git">
-  <img src="https://img.shields.io/badge/Docker-black?logo=docker">
 </p>
